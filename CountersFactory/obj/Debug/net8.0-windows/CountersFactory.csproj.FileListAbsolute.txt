@@ -1,0 +1,16 @@
+C:\Users\NRD\Desktop\LaSalle - Winter 2024\Object Oriented Programming\CountersFactory\CountersFactory\bin\Debug\net8.0-windows\CountersFactory.exe
+C:\Users\NRD\Desktop\LaSalle - Winter 2024\Object Oriented Programming\CountersFactory\CountersFactory\bin\Debug\net8.0-windows\CountersFactory.deps.json
+C:\Users\NRD\Desktop\LaSalle - Winter 2024\Object Oriented Programming\CountersFactory\CountersFactory\bin\Debug\net8.0-windows\CountersFactory.runtimeconfig.json
+C:\Users\NRD\Desktop\LaSalle - Winter 2024\Object Oriented Programming\CountersFactory\CountersFactory\bin\Debug\net8.0-windows\CountersFactory.dll
+C:\Users\NRD\Desktop\LaSalle - Winter 2024\Object Oriented Programming\CountersFactory\CountersFactory\bin\Debug\net8.0-windows\CountersFactory.pdb
+C:\Users\NRD\Desktop\LaSalle - Winter 2024\Object Oriented Programming\CountersFactory\CountersFactory\obj\Debug\net8.0-windows\CountersFactory.Form1.resources
+C:\Users\NRD\Desktop\LaSalle - Winter 2024\Object Oriented Programming\CountersFactory\CountersFactory\obj\Debug\net8.0-windows\CountersFactory.csproj.GenerateResource.cache
+C:\Users\NRD\Desktop\LaSalle - Winter 2024\Object Oriented Programming\CountersFactory\CountersFactory\obj\Debug\net8.0-windows\CountersFactory.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\NRD\Desktop\LaSalle - Winter 2024\Object Oriented Programming\CountersFactory\CountersFactory\obj\Debug\net8.0-windows\CountersFactory.AssemblyInfoInputs.cache
+C:\Users\NRD\Desktop\LaSalle - Winter 2024\Object Oriented Programming\CountersFactory\CountersFactory\obj\Debug\net8.0-windows\CountersFactory.AssemblyInfo.cs
+C:\Users\NRD\Desktop\LaSalle - Winter 2024\Object Oriented Programming\CountersFactory\CountersFactory\obj\Debug\net8.0-windows\CountersFactory.csproj.CoreCompileInputs.cache
+C:\Users\NRD\Desktop\LaSalle - Winter 2024\Object Oriented Programming\CountersFactory\CountersFactory\obj\Debug\net8.0-windows\CountersFactory.dll
+C:\Users\NRD\Desktop\LaSalle - Winter 2024\Object Oriented Programming\CountersFactory\CountersFactory\obj\Debug\net8.0-windows\refint\CountersFactory.dll
+C:\Users\NRD\Desktop\LaSalle - Winter 2024\Object Oriented Programming\CountersFactory\CountersFactory\obj\Debug\net8.0-windows\CountersFactory.pdb
+C:\Users\NRD\Desktop\LaSalle - Winter 2024\Object Oriented Programming\CountersFactory\CountersFactory\obj\Debug\net8.0-windows\CountersFactory.genruntimeconfig.cache
+C:\Users\NRD\Desktop\LaSalle - Winter 2024\Object Oriented Programming\CountersFactory\CountersFactory\obj\Debug\net8.0-windows\ref\CountersFactory.dll
